@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: #2b1d2e;
+  background: #ffffff;
+  font: 18px/1.6 "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 6vw;
+}
+
+.logo { margin: 0; font-size: 21px; font-weight: bold; }
+
+nav { display: flex; flex-wrap: wrap; gap: 24px; }
+nav a { color: #5b2a63; }
+
+.welcome { padding: 80px 6vw; color: #ffffff; background: #5b2a63; }
+.welcome h1 { max-width: 14ch; margin: 0 0 16px; font-size: clamp(36px, 6vw, 60px); line-height: 1.1; }
+.welcome p { max-width: 46ch; margin: 0 0 28px; }
+
+.button {
+  display: inline-block;
+  padding: 13px 26px;
+  color: #2b1d2e;
+  background: #ffc94d;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu { padding: 56px 6vw; }
+.menu h2, footer h2 { margin: 0 0 20px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 32px; }
+.card { padding-top: 16px; border-top: 3px solid #5b2a63; }
+.card h3 { margin: 0 0 6px; }
+.card p { margin: 0 0 8px; }
+.price { font-weight: bold; }
+
+footer { padding: 40px 6vw; background: #f3edf4; }
+footer p { margin: 0; }
